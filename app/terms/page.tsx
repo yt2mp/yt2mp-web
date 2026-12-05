@@ -71,7 +71,7 @@ export default function Terms() {
 
                 <h2>8. Contact</h2>
                 <p>
-                    Questions or complaints, including a copyright concern: <a href={ISSUES_URL}>open an issue</a>.
+                    Questions or complaints, including a copyright concern: email <a href="mailto:yt2mp@proton.me">yt2mp@proton.me</a> or <a href={ISSUES_URL}>open an issue</a>.
                 </p>
             </main>
 

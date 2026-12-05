@@ -10,6 +10,7 @@ export default function Footer() {
                         GPL-3.0-or-later
                     </a>
                     <a href="/terms">Terms</a>
+                    <a href="mailto:yt2mp@proton.me">Contact</a>
                     <a href="/#privacy">Privacy</a>
                     <a href={REPO_URL} target="_blank" rel="noreferrer">
                         Source
