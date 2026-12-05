@@ -3,7 +3,8 @@ import CopyCommand from "@/components/CopyCommand";
 import Reveal from "@/components/Reveal";
 import DownloadSplit from "@/components/DownloadSplit";
 import OpenOnHash from "@/components/OpenOnHash";
-import {GITHUB_URL, LINUX_URL, REPO_URL, LICENSE_URL, ISSUES_URL, SITE_URL, VERSION, INSTALLER_NAME, INSTALLER_SHA256, INSTALLER_SIZE, APPIMAGE_NAME, ANDROID_URL, APK_NAME, MSI_URL, MSI_NAME} from "@/lib/site";
+import Footer from "@/components/Footer";
+import {GITHUB_URL, LINUX_URL, REPO_URL, LICENSE_URL, SITE_URL, VERSION, INSTALLER_NAME, INSTALLER_SHA256, INSTALLER_SIZE, APPIMAGE_NAME, ANDROID_URL, APK_NAME, MSI_URL, MSI_NAME} from "@/lib/site";
 
 // Structured data: a SoftwareApplication node so the download surfaces as a
 // rich result, plus an FAQPage built from the questions the page already
@@ -456,11 +457,11 @@ export default function Home() {
                             <summary>Code signing policy</summary>
                             <div className="detail-body">
                                 <p>
-                                    Windows installers are not code-signed yet. We are applying for free code signing for open source projects from{" "}
+                                    Windows installers are not code-signed yet. We applied for free code signing for open source projects from{" "}
                                     <a href="https://signpath.org/" target="_blank" rel="noreferrer">
                                         SignPath Foundation
                                     </a>
-                                    . Once it is approved, this section will say so, and every release will be signed with the foundation&apos;s certificate after a manual approval.
+                                    ; the program wants a project to show more public adoption first, so we will apply again as the project grows. When a certificate is in place, this section will say so and every release will be signed after a manual approval.
                                 </p>
                                 <p>
                                     Roles: <a href="https://github.com/Albis0">Albis0</a> is the author, committer, reviewer and approver of every release. Releases are built from the public source by GitHub
@@ -541,25 +542,7 @@ export default function Home() {
                 </section>
             </main>
 
-            <footer className="foot">
-                <div className="foot-in wrap">
-                    <span>yt2mp {VERSION} &middot; &copy; 2026 yt2mp contributors</span>
-                    <nav className="foot-links" aria-label="Project">
-                        <a href={LICENSE_URL} target="_blank" rel="noreferrer">
-                            GPL-3.0-or-later
-                        </a>
-                        <a href={REPO_URL} target="_blank" rel="noreferrer">
-                            Source
-                        </a>
-                        <a href={ISSUES_URL} target="_blank" rel="noreferrer">
-                            Issues
-                        </a>
-                    </nav>
-                    <p className="foot-note">
-                        Free software, licensed under the GPL-3.0-or-later. yt2mp is not affiliated with or endorsed by YouTube, Spotify, TikTok, Instagram, X or Twitch. Those names belong to their owners.
-                    </p>
-                </div>
-            </footer>
+            <Footer />
         </div>
     );
 }

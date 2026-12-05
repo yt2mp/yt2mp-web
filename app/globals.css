@@ -788,6 +788,51 @@ img {
   color: var(--text);
 }
 
+/* ---------- Legal pages ---------- */
+
+.legal {
+  max-width: 760px;
+  padding-top: clamp(96px, 14vw, 160px);
+}
+
+.legal h1 {
+  margin: 0 0 12px;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.legal .meta {
+  margin: 0 0 48px;
+  font-size: 14px;
+  color: var(--text-3);
+}
+
+.legal h2 {
+  margin: 40px 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.legal p,
+.legal li {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-2);
+}
+
+.legal ul {
+  padding-left: 20px;
+}
+
+.legal a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- Motion (only when the visitor allows it) ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
