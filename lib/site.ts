@@ -2,9 +2,8 @@
 // derived from it, so a release bump can never leave a filename pointing at a
 // build that no longer exists.
 //
-// `app/scripts/version.mjs` rewrites this single line and the matching fields in
-// app/package.json, app/src-tauri/Cargo.toml and web/package.json
-// together. Do not hand-edit one of them.
+// After a desktop release, bump VERSION here (and "version" in package.json) to
+// match, in the same push. The app repo (yt2mp/yt2mp) no longer touches this file.
 export const VERSION = "0.8.3";
 
 export const REPO_URL = "https://github.com/yt2mp/yt2mp";
