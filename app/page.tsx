@@ -543,7 +543,7 @@ export default function Home() {
 
             <footer className="foot">
                 <div className="foot-in wrap">
-                    <span>yt2mp {VERSION}</span>
+                    <span>yt2mp {VERSION} &middot; &copy; 2026 yt2mp contributors</span>
                     <nav className="foot-links" aria-label="Project">
                         <a href={LICENSE_URL} target="_blank" rel="noreferrer">
                             GPL-3.0-or-later
@@ -555,6 +555,9 @@ export default function Home() {
                             Issues
                         </a>
                     </nav>
+                    <p className="foot-note">
+                        Free software, licensed under the GPL-3.0-or-later. yt2mp is not affiliated with or endorsed by YouTube, Spotify, TikTok, Instagram, X or Twitch. Those names belong to their owners.
+                    </p>
                 </div>
             </footer>
         </div>

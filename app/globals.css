@@ -776,6 +776,14 @@ img {
   gap: 24px;
 }
 
+.foot-note {
+  flex-basis: 100%;
+  margin: 0;
+  max-width: 72ch;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .foot-links a:hover {
   color: var(--text);
 }
