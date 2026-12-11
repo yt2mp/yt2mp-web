@@ -4,7 +4,7 @@
 //
 // After a desktop release, bump VERSION here (and "version" in package.json) to
 // match, in the same push. The app repo (yt2mp/yt2mp) no longer touches this file.
-export const VERSION = "0.8.3";
+export const VERSION = "0.9.0";
 
 export const REPO_URL = "https://github.com/yt2mp/yt2mp";
 export const LICENSE_URL = "https://github.com/yt2mp/yt2mp/blob/main/LICENSE";
@@ -30,8 +30,12 @@ export const LINUX_URL = `${RELEASE_DOWNLOAD}/${APPIMAGE_NAME}`;
 // carry its version, so one tag gives every platform. They are uploaded by hand
 // to the release (the APK is built in its own repo); a release without them
 // makes these two links 404 until they are attached.
-export const APK_NAME = `yt2mp_${VERSION}_android.apk`;
-export const ANDROID_URL = `${RELEASE_DOWNLOAD}/${APK_NAME}`;
+//
+// Android did not move with 0.9.0: its link stays on the release that holds the
+// APK until a new one is built.
+const ANDROID_VERSION = "0.8.3";
+export const APK_NAME = `yt2mp_${ANDROID_VERSION}_android.apk`;
+export const ANDROID_URL = `${REPO_URL}/releases/download/v${ANDROID_VERSION}/${APK_NAME}`;
 export const MSI_NAME = `yt2mp_${VERSION}_x64_en-US.msi`;
 export const MSI_URL = `${RELEASE_DOWNLOAD}/${MSI_NAME}`;
 
