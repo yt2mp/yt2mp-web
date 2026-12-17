@@ -4,7 +4,7 @@
 //
 // After a desktop release, bump VERSION here (and "version" in package.json) to
 // match, in the same push. The app repo (yt2mp/yt2mp) no longer touches this file.
-export const VERSION = "0.9.0";
+export const VERSION = "0.9.1";
 
 export const REPO_URL = "https://github.com/yt2mp/yt2mp";
 export const LICENSE_URL = "https://github.com/yt2mp/yt2mp/blob/main/LICENSE";
@@ -66,7 +66,7 @@ export const DRIVE_URL =
 // `null` means "no verified artifact for this version yet", and the page
 // omits the verification block rather than vouching for something it cannot
 // check.
-export const INSTALLER_SHA256: string | null = null;
+export const INSTALLER_SHA256: string | null = "a17ef303376d696f6a3bcf7d059aec5ad2f1686de1ed447c9f689fda0ea7fd89";
 
 // 46.5 MB: ffmpeg, yt-dlp and the JS runtime ship inside the installer, so a
 // fresh install works offline with nothing to fetch on first run. The app can
@@ -75,7 +75,7 @@ export const INSTALLER_SHA256: string | null = null;
 //
 // Measured from the published artifact alongside the hash above, not from a
 // local build — the two have to describe the same file.
-export const INSTALLER_SIZE: string | null = null;
+export const INSTALLER_SIZE: string | null = "74.3 MB";
 
 // Sites the app can download from, in the order the app's own tabs present
 // them. Single source for the page copy and the structured data.
